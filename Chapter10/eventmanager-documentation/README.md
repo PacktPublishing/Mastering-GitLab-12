@@ -5,7 +5,7 @@
 Example plain HTML site using GitLab Pages.
 
 Learn more about GitLab Pages at https://pages.gitlab.io and the official
-documentation https://docs.gitlab.com/ce/user/project/pages/.
+documentation https://docs.gitlab.com/user/project/pages/.
 
 ---
 
@@ -63,5 +63,5 @@ unless you want to contribute back to the upstream project.
 
 [ci]: https://about.gitlab.com/gitlab-ci/
 [index.html]: https://gitlab.com/pages/plain-html/blob/master/public/index.html
-[userpages]: https://docs.gitlab.com/ce/user/project/pages/introduction.html#user-or-group-pages
-[projpages]: https://docs.gitlab.com/ce/user/project/pages/introduction.html#project-pages
+[userpages]: https://docs.gitlab.com/user/project/pages/introduction/
+[projpages]: https://docs.gitlab.com/user/project/pages/introduction/
