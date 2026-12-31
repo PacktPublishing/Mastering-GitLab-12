@@ -44,9 +44,9 @@ GEM
       timeout
     net-smtp (0.5.2)
       net-protocol
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     prism (2.1.0)
-    puma (8.0.2)
+    puma (8.0.4)
       nio4r (~> 2.0)
     rack (3.2.8)
     rack-protection (4.2.1)
